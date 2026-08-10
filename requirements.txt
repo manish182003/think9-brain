@@ -1,0 +1,6 @@
+chromadb
+sentence-transformers
+python-frontmatter
+pyyaml
+streamlit
+anthropic
